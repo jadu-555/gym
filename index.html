@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Shiva Gym</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Jadu Gym</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Classes</a>
+            <a href="#">Trainers</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+    <section class="hero">
+        <h2>Achieve Your Fitness Goals!</h2>
+        <p>Professional trainers | Modern equipment | Personalised plans</p>
+        <button onclick="showForm()">Join Now</button>
+    </section>
+    <section class="facilities">
+        <h3>Our Facilities</h3>
+        <ul>
+            <li>24/7 Access</li>
+            <li>Cardio Zone</li>
+            <li>Weight Training</li>
+            <li>Group Classes</li>
+        </ul>
+    </section>
+    <section class="trainers">
+        <h3>Our Trainers</h3>
+        <div class="trainer">
+            <img src="C:\Users\sharm\Desktop\MY DUCO/100" alt="Trainer">
+            <p>ShivakantSharma - Certified Personal Trainer</p>
+        </div>
+        <div class="trainer">
+            <img src="https://via.placeholder.com/100" alt="Trainer">
+            <p>Jadu 555- Yoga Instructor</p>
+        </div>
+    </section>
+    <section id="joinFormSection" style="display:none;">
+        <h3>Join Flex Gym</h3>
+        <form id="joinForm" onsubmit="return validateForm();">
+            <label>Name: <input type="text" id="name"></label><br>
+            <label>Email: <input type="email" id="email"></label><br>
+            <label>Mobile: <input type="text" id="mobile"></label><br>
+            <button type="submit">Submit</button>
+            <span id="formMsg"></span>
+        </form>
+    </section>
+    <footer>
+        <p>© 2025 Shiva, Greater Noida</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

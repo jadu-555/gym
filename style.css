@@ -1,0 +1,82 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f7f7f7;
+    color: #222;
+}
+
+header {
+    background: #222;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+nav a {
+    color: #ffc107;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    background: #ffc107;
+    color: #222;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.facilities,
+.trainers {
+    background: #fff;
+    margin: 30px 10%;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+ul {
+    list-style-type: square;
+}
+
+.trainers {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.trainer {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#joinFormSection {
+    background: #fff3cd;
+    margin: 30px 10%;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+footer {
+    text-align: center;
+    background: #222;
+    color: #fff;
+    padding: 12px 0;
+    margin-top: 40px;
+}
+
+button {
+    background: #222;
+    color: #ffc107;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ffc107;
+    color: #222;
+}
